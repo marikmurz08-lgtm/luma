@@ -1,8 +1,8 @@
-[![Luma — лёгкий браузер для Windows](assets/cover.png)](https://luma.runs-at.dev/)
+[![Luma — лёгкий браузер для Windows](assets/cover.png)](https://marikmurz08-lgtm.github.io/luma/)
 
 # Luma для Windows
 
-[Сайт и демо](https://luma.runs-at.dev/) · [Скачать установщик](https://github.com/marikmurz08-lgtm/luma/releases/download/v1.2.0/Luma-Setup.msi) · [Скачать EXE](https://github.com/marikmurz08-lgtm/luma/releases/download/v1.2.0/Luma.exe) · [Исходники](https://github.com/marikmurz08-lgtm/luma/releases/download/v1.2.0/Luma-source.zip) · [SHA-256](downloads/SHA256SUMS.txt)
+[Сайт и демо](https://marikmurz08-lgtm.github.io/luma/) · [Скачать установщик](https://github.com/marikmurz08-lgtm/luma/releases/download/v1.2.0/Luma-Setup.msi) · [Скачать EXE](https://github.com/marikmurz08-lgtm/luma/releases/download/v1.2.0/Luma.exe) · [Исходники](https://github.com/marikmurz08-lgtm/luma/releases/download/v1.2.0/Luma-source.zip) · [SHA-256](downloads/SHA256SUMS.txt)
 
 Luma усыпляет фоновые вкладки и открывает импортированные страницы только при выборе. Оболочка написана на Rust и C++ с использованием Win32. Сайты отображает системный WebView2.
 
