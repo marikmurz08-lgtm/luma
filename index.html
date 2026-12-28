@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#000000">
+  <title>Luma — лёгкий браузер для Windows</title>
+  <meta name="description" content="Скачать Luma 1.2.0 для Windows 10 и 11 x64. Чёрный интерфейс, три режима экономии памяти и перенос вкладок при установке.">
+  <meta property="og:title" content="Luma — лёгкий браузер для Windows">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="ru_RU">
+  <meta property="og:description" content="Оставьте вкладки открытыми. Luma усыпит те, которыми вы пока не пользуетесь.">
+  <meta property="og:image" content="https://marikmurz08-lgtm.github.io/luma/assets/cover.png">
+  <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/cyrillic.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="site.js"></script>
+</head>
+<body id="top">
+  <header class="wrap">
+    <a class="brand" href="#top"><img width="38" height="38" src="assets/mark.svg" alt="">Luma</a>
+    <nav id="navigation" aria-label="Основное меню">
+      <a href="#overview">Обзор</a><a href="#memory">Экономия памяти</a><a href="#faq">Вопросы</a>
+    </nav>
+    <a class="small" href="#download">Скачать</a>
+    <button id="menu" aria-label="Меню" aria-controls="navigation" aria-expanded="false"><span></span><span></span></button>
+  </header>
+  <main>
+    <section class="hero" id="overview" aria-labelledby="name">
+      <div class="silk"></div>
+      <h1 id="name">Luma</h1>
+      <p class="lead">Лёгкий браузер для Windows</p>
+      <p class="intro">Усыпляет фоновые вкладки и освобождает память.</p>
+      <div class="actions">
+        <a class="button light" href="downloads/Luma-Setup.msi" download>
+          <svg width="17" height="17" viewBox="0 0 17 17" fill="currentColor" aria-hidden="true"><path d="M0 0h8v8H0zm9 0h8v8H9zM0 9h8v8H0zm9 0h8v8H9z"/></svg>Скачать для Windows
+        </a>
+        <a class="button dark" href="assets/demo.mp4" data-play>
+          <svg width="15" height="16" viewBox="0 0 15 16" aria-hidden="true"><path d="M2 2Q2 0 4 1L14 7Q15.6 8 14 9L4 15Q2 16 2 14Z" fill="currentColor"/></svg>Смотреть демо
+        </a>
+      </div>
+      <p class="version">Версия 1.2.0 <i></i> Windows 10 / 11 x64 <i></i> 1,1 МБ</p>
+      <a href="assets/demo.mp4" class="window" data-play aria-label="Воспроизвести демо Luma, 9 секунд">
+        <img src="assets/luma.webp" width="1280" height="800" alt="Новая вкладка Luma с часами, поисковой строкой и ярлыками сайтов">
+      </a>
+    </section>
+    <section id="memory" class="wrap split appear">
+      <div>
+        <h2>Как Luma<br><span>экономит память</span></h2>
+        <p>Выберите, сколько недавних страниц оставить в памяти. Остальные Luma сможет выгрузить и открыть заново, когда вы к ним вернётесь.</p>
+      </div>
+      <div class="simulator">
+        <div class="modes" role="group" aria-label="Сравнить режимы памяти">
+          <button type="button" aria-pressed="true">Экономный</button>
+          <button type="button" aria-pressed="false">Баланс</button>
+          <button type="button" aria-pressed="false">Только сон</button>
+        </div>
+        <div class="tabs" aria-hidden="true"><b></b><b></b><b></b><b></b><b></b><b></b></div>
+        <p id="result" aria-live="polite">Одна фоновая вкладка остаётся в памяти до 90 секунд. Остальные можно выгрузить уже через 6 секунд.</p>
+      </div>
+    </section>
+    <section id="faq" class="wrap split appear">
+      <h2>Вопросы<br><span>и ответы</span></h2>
+      <div class="questions">
+        <details><summary>Как перенести открытые вкладки?</summary><p>Оставьте включённым перенос при установке. Luma ищет сохранённые сеансы Chrome, Edge, Firefox, Axiom и Яндекс Браузера. За один раз можно перенести до 500 уникальных адресов. Страницы загрузятся при выборе вкладки.</p><p>Если нужного сеанса нет, закройте исходный браузер обычным способом и нажмите <kbd>Ctrl + Shift + I</kbd> в Luma для повторного импорта.</p></details>
+        <details><summary>Что будет с паролями и входом на сайты?</summary><p>Установщик переносит адреса вкладок. Пароли, cookies и активные входы остаются в исходном браузере. В Luma можно включить сохранение паролей при следующем входе. Облачной синхронизации нет.</p></details>
+        <details><summary>Как оставить важную страницу активной?</summary><p>Нажмите правой кнопкой на вкладку и выберите «Не усыплять». Это полезно для звонков и редакторов. Luma защищает вкладки со звуком, загрузкой и обнаруженным вводом, но не все формы можно распознать. При выгрузке несохранённые изменения могут пропасть.</p></details>
+        <details><summary>Как устроен браузер?</summary><p>Оболочка Luma написана на Rust и C++ с использованием Win32. Сайты открывает системный Microsoft Edge WebView2 Runtime. Если его нет, установите <a href="https://developer.microsoft.com/microsoft-edge/webview2/" rel="noopener">WebView2 с сайта Microsoft</a>. Расход памяти зависит от открытых страниц.</p></details>
+        <details><summary>Можно отключить анимации?</summary><p>Да. Откройте настройки Luma и выключите «Анимации». Браузер также учитывает системную настройку эффектов движения в Windows.</p></details>
+      </div>
+    </section>
+    <section id="download" class="wrap split appear">
+      <div>
+        <h2>Скачать Luma</h2>
+        <p>Версия 1.2.0 для Windows 10 и 11 x64.<br>Для работы нужен WebView2.</p>
+      </div>
+      <div>
+        <a class="file" href="downloads/Luma-Setup.msi" download><strong>Установщик</strong><span>MSI · 1,1 МБ</span></a>
+        <a class="file" href="downloads/Luma.exe" download><strong>Без установки</strong><span>EXE · 1,6 МБ</span></a>
+        <p class="note">У файлов нет цифровой подписи издателя. Обе версии используют один локальный профиль. Обновления устанавливаются вручную.</p>
+        <a class="hash" href="downloads/SHA256SUMS.txt">Контрольные суммы SHA-256</a>
+      </div>
+    </section>
+  </main>
+  <footer class="wrap"><a class="brand" href="#top"><img width="32" height="32" src="assets/mark.svg" alt="">Luma</a>
+    <a class="github" href="https://github.com/marikmurz08-lgtm/luma"><img src="assets/github.svg" width="18" height="18" alt="">GitHub</a><a href="credits.txt">Лицензии компонентов</a><a href="#top">Наверх</a>
+  </footer>
+  <dialog aria-label="Демонстрация браузера Luma">
+    <div><span>Luma 1.2.0</span><button aria-label="Закрыть" autofocus>×</button></div>
+    <video src="assets/demo.mp4" preload="none" poster="assets/luma.webp" controls playsinline muted aria-label="Плавное переключение вкладок, ярлыки и настройки Luma"></video>
+  </dialog>
+</body></html>
+
